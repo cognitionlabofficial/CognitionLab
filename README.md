@@ -6,8 +6,6 @@ desktop app built with Tauri 2, Rust and React.
 Everything runs on your own machine. No account, no server, no network calls. Your results are
 stored in a local SQLite database and nowhere else.
 
-![Inhibitory Strobe countdown](docs/screenshot-inhibitory-strobe.png)
-
 ## Download
 
 Grab the latest Windows build from the [Releases](../../releases/latest) page.
