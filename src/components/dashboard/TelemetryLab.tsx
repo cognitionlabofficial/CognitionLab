@@ -1,0 +1,7 @@
+import type { DashboardData } from '../../types/cognition';
+import { CognitiveRadarSVG } from '../analytics/CognitiveRadarSVG';
+import { EloProgressionChartSVG } from '../analytics/EloProgressionChartSVG';
+import { LatencyHistogramSVG } from '../analytics/LatencyHistogramSVG';
+import { FSRSRetentionCurveSVG } from '../analytics/FSRSRetentionCurveSVG';
+
+export function TelemetryLab({data}:{data:DashboardData}) {return <div className="p-6 space-y-5"><div><h1 className="text-xl font-semibold">Telemetry Laboratory</h1><p className="text-xs text-slate-500 mt-1">Longitudinal rating, hardware latency and memory-retention analysis.</p></div><div className="grid grid-cols-2 gap-5"><section className="rounded-xl border border-grid bg-panel p-5"><h2 className="text-sm font-semibold mb-2">Cognitive Vector Field</h2><CognitiveRadarSVG ratings={data.ratings}/></section><section className="rounded-xl border border-grid bg-panel p-5"><h2 className="text-sm font-semibold mb-2">FSRS Persona Retention</h2><FSRSRetentionCurveSVG personas={data.personas}/></section></div><section className="rounded-xl border border-grid bg-panel p-5"><h2 className="text-sm font-semibold mb-2">Rating Trajectories</h2><EloProgressionChartSVG sessions={data.sessions}/></section><section className="rounded-xl border border-grid bg-panel p-5"><h2 className="text-sm font-semibold mb-2">Latency Distribution & Cognitive Jitter</h2><LatencyHistogramSVG sessions={data.sessions}/></section></div>;}
